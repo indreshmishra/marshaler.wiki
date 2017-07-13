@@ -1,4 +1,4 @@
-Let say, we have following python classes
+Let say, we have following python classes  
 `
 class Address(CommonObject):
 
@@ -17,7 +17,7 @@ class User(CommonObject):
 `
 User class contains a field, whose type we want to be Address. So we need to put a variable in __init__ method with same name as method parameters having expected Type declared. 
 
-So let say we have a json string as following
+So let say we have a json string as following  
 
 `
 st = '{"name":"User1","address":{"address":"test address","state":"NY","country":"US"}}'
@@ -27,7 +27,7 @@ st = '{"name":"User1","address":{"address":"test address","state":"NY","country"
 Do following import
 from rwork.marshaler import CommonObject
 
-Make your Model classes subclasses of CommonObject
+Make your Model classes subclasses of CommonObject  
 
 `
 u = User()
